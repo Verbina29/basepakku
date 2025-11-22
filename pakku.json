@@ -1,0 +1,27 @@
+{
+    "name": "basepakku",
+    "version": "0.0.1",
+    "overrides": [
+        "config"
+    ],
+    "projects": {
+        "advanced-backups": {
+            "side": "BOTH"
+            },
+        "cant-sleep-clowns-will-eat-me": {
+            "side": "BOTH"
+            },
+        "get-it-together-drops": {
+            "side": "BOTH"
+            },
+        "leaves-be-gone": {
+            "side": "BOTH"
+            },
+        "lmft": {
+            "side": "BOTH"
+            },
+        "notenoughrecipebook": {
+            "side": "BOTH"
+            }
+    }
+}
